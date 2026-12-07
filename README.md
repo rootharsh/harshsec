@@ -1,4 +1,4 @@
-<a href="https://harshsec.in"><img src="assets/banner.svg" alt="Harsh R. — breaking things on purpose. Learning cybersecurity, building with AI." width="100%"></a>
+<a href="https://harshsec.in"><img src="banner.svg" alt="Harsh R. — breaking things on purpose. Learning cybersecurity, building with AI." width="100%"></a>
 
 <p align="center">
   <a href="https://harshsec.in"><img src="https://img.shields.io/badge/harshsec.in-0B0B0A?style=for-the-badge&logo=googlechrome&logoColor=E8A33D" alt="Portfolio"></a>
@@ -9,7 +9,7 @@
 
 <br>
 
-<img src="assets/whoami.svg" alt="whoami: into hacking since 2023, Diploma in IT year 1, Coursera Cybersecurity in progress, AI writes most of my code while I design, test and learn it, up next TryHackMe, Python, Nmap and Wireshark" width="100%">
+<img src="whoami.svg" alt="whoami: into hacking since 2023, Diploma in IT year 1, Coursera Cybersecurity in progress, AI writes most of my code while I design, test and learn it, up next TryHackMe, Python, Nmap and Wireshark" width="100%">
 
 <br>
 
