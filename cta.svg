@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+<defs>
+<radialGradient id="gl" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#E8A33D" stop-opacity=".22"/><stop offset="1" stop-color="#E8A33D" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".03"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".02"/></pattern>
+<clipPath id="cl"><rect width="1200" height="110" rx="20"/></clipPath>
+</defs>
+<style>
+.serif{font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-style:italic}
+.sans{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.fade{opacity:0;animation:fade .6s ease forwards}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.pulse{animation:pu 2s ease-in-out infinite}@keyframes pu{50%{opacity:.3}}
+
+</style>
+<g clip-path="url(#cl)"><rect width="1200" height="110" fill="#0B0B0A"/><rect width="1200" height="110" fill="url(#grid)"/><rect width="1200" height="110" fill="url(#gl)"/>
+<rect x="0" y="0" width="1200" height="110" fill="url(#gl)"/><text x="600" y="66" text-anchor="middle" class="sans" font-size="30" font-weight="700" fill="#EDEAE2" letter-spacing="-.5">Enter <tspan class="serif" font-size="36" font-weight="400" fill="#E8A33D">harshsec.in</tspan> <tspan fill="#E8A33D">→</tspan></text>
+<rect width="1200" height="110" fill="url(#scan)"/></g>
+<rect x=".5" y=".5" width="1199" height="109" rx="20" fill="none" stroke="#2A2A26"/>
+</svg>
